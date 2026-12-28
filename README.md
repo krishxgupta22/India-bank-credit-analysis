@@ -4,7 +4,7 @@
 
 An MBA Finance analytics project using Reserve Bank of India data, Python and Google Colab.
 
-[Open the notebook in Google Colab](https://colab.research.google.com/drive/1PMUYGP-DJiY6WYyHZVMqmavJNwJfSRIZ?usp=sharing) · [Presentation](presentation/credit_committee_presentation.pdf) · [Research brief](reports/research_brief.docx) · [NotebookLM notebook](https://notebooklm.google.com/notebook/08f5afdb-7e59-4664-972c-3c378aa9f78e)
+[Open the notebook in Google Colab](https://colab.research.google.com/drive/1PMUYGP-DJiY6WYyHZVMqmavJNwJfSRIZ?usp=sharing) · [Presentation](presentation/credit_committee_presentation.pdf) · [Research brief](reports/research_brief.docx) · [NotebookLM notebook] (https://notebook.google.com/notebook/08f5afdb-7e59-4664-972c-3c378aa9f78e)
 
 ## Key findings (31 May 2026, against May 2025)
 
